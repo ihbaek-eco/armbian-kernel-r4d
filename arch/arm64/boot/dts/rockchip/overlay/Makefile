@@ -156,6 +156,7 @@ dtbo-$(CONFIG_ARCH_ROCKCHIP) += \
 	rk3576-can0-m2.dtbo \
 	rk3576-can1-m1.dtbo \
 	rk3576-can1-m2.dtbo \
+	rk3576-can1-m3.dtbo \
 	rk3576-i2c0-m1.dtbo \
 	rk3576-i2c1-m0.dtbo \
 	rk3576-i2c2-m0.dtbo \
